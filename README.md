@@ -1,0 +1,1 @@
+Página interativa para divulgar a palestra “O dia a dia de um Engenheiro Informático”, na Universidade Portucalense. Inclui os detalhes do evento, uma contagem decrescente, os temas da palestra e a opção de guardar o evento no calendário.
