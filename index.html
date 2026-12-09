@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b28">
+  <meta name="description" content="Palestra presencial: O dia a dia de um engenheiro informático — bastidores, rotina e desafios reais.">
+  <title>O dia a dia de um Engenheiro Informático</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Página inicial"><span class="brand-mark">&lt;/&gt;</span><span>ENG<span class="brand-dot">.</span> INFORMÁTICA</span></a>
+    <nav aria-label="Navegação principal"><a href="#evento">O evento</a><a href="#temas">O que vais descobrir</a><a href="#local">Localização</a></nav>
+    <a class="nav-cta" href="#evento">21 DEZ <span>↗</span></a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div><div class="glow glow-a" aria-hidden="true"></div><div class="glow glow-b" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> PALESTRA PRESENCIAL · UNIVERSIDADE PORTUCALENSE</p>
+        <p class="pretitle">O DIA A DIA DE UM</p>
+        <h1>ENGENHEIRO<br><span>INFORMÁTICO</span></h1>
+        <p class="hero-subtitle">O quotidiano de um programador.</p>
+        <p class="hero-text">A engenharia informática dá-te independência para resolver problemas reais e criar o futuro.</p>
+        <div class="hero-actions"><a class="primary-button" href="#evento">Ver detalhes do evento <span aria-hidden="true">↓</span></a><a class="text-link" href="#temas">Explorar os temas <span>↗</span></a></div>
+        <div class="hero-meta"><span><b>21</b> DEZEMBRO 2026</span><i></i><span><b>14:00</b> HORAS</span></div>
+      </div>
+      <div class="poster-wrap"><div class="poster-frame"><img src="poster-palestra.jpg" alt="Cartaz da palestra presencial sobre o dia a dia de um engenheiro informático, a 21 de dezembro de 2026 às 14 horas, na Universidade Portucalense."></div><span class="poster-label">Bastidores · Rotina · Desafios reais</span><span class="poster-orbit" aria-hidden="true">&lt;/&gt;</span></div>
+      <div class="hero-bottom"><span>TECNOLOGIA COM IMPACTO REAL</span><a href="#evento">DESCOBRE MAIS <span>↓</span></a></div>
+    </section>
+
+    <section class="event section-wrap" id="evento">
+      <div class="section-heading"><div><p class="eyebrow">01 — MARCA NA AGENDA</p><h2>Uma conversa sobre<br>o trabalho por trás do código<span class="accent">.</span></h2></div><p class="section-intro">Uma palestra presencial para conhecer os bastidores da profissão, a rotina de um programador e os desafios reais da área.</p></div>
+      <div class="event-layout">
+        <div class="event-details">
+          <div class="detail-row"><span class="detail-icon">▦</span><div><small>DATA</small><strong>21 de dezembro de 2026</strong><span>Segunda-feira</span></div></div>
+          <div class="detail-row"><span class="detail-icon">◷</span><div><small>HORA</small><strong>14:00</strong><span>Hora local</span></div></div>
+          <div class="detail-row" id="local"><span class="detail-icon">⌖</span><div><small>LOCAL</small><strong>Sala 301</strong><span>Universidade Portucalense</span></div></div>
+          <button class="calendar-button" id="calendarButton"><span>＋</span> Adicionar ao calendário</button>
+          <p class="calendar-feedback" id="calendarFeedback" aria-live="polite"></p>
+        </div>
+        <div class="countdown-card"><div class="countdown-top"><span class="live-dot"></span><span id="countdownLabel">CONTAGEM PARA A PALESTRA</span><span class="countdown-code">21.12.26</span></div><div class="countdown" aria-live="polite"><div><b id="days">--</b><span>DIAS</span></div><i>:</i><div><b id="hours">--</b><span>HORAS</span></div><i>:</i><div><b id="minutes">--</b><span>MIN</span></div><i>:</i><div><b id="seconds">--</b><span>SEG</span></div></div><p id="countdownMessage">A preparar a próxima etapa…</p><div class="countdown-line"><span id="countdownProgress"></span></div><div class="countdown-bottom"><span>UNIVERSIDADE PORTUCALENSE</span><span>PORTO · PT</span></div></div>
+      </div>
+    </section>
+
+    <section class="topics section-wrap" id="temas"><div class="section-heading"><div><p class="eyebrow">02 — O QUE VAIS DESCOBRIR</p><h2>Da rotina aos desafios<br>reais<span class="accent">.</span></h2></div><p class="section-intro">Três perspetivas para compreender melhor a profissão e as ferramentas que ajudam a transformar ideias em soluções.</p></div>
+      <div class="topic-grid">
+        <button class="topic-card" aria-expanded="false"><span class="topic-index">01 / BASTIDORES</span><span class="topic-icon">▣</span><h3>Bastidores da profissão</h3><p>O que acontece para lá do ecrã e do código.</p><span class="topic-more">Ver detalhe <b>＋</b></span><span class="topic-detail">Conhece o contexto, as decisões e a colaboração que fazem parte do trabalho em Engenharia Informática.</span></button>
+        <button class="topic-card" aria-expanded="false"><span class="topic-index">02 / ROTINA REAL</span><span class="topic-icon">◷</span><h3>Rotina real</h3><p>Como pode ser o quotidiano de um programador.</p><span class="topic-more">Ver detalhe <b>＋</b></span><span class="topic-detail">Uma visão próxima das tarefas, da organização do dia e das diferentes atividades além de programar.</span></button>
+        <button class="topic-card" aria-expanded="false"><span class="topic-index">03 / DESAFIOS &amp; FERRAMENTAS</span><span class="topic-icon">⚙</span><h3>Desafios e ferramentas</h3><p>Resolver problemas reais com tecnologia.</p><span class="topic-more">Ver detalhe <b>＋</b></span><span class="topic-detail">Explora os desafios da área e as ferramentas usadas para criar, testar e melhorar soluções.</span></button>
+      </div>
+      <div class="statement"><span class="statement-mark">“</span><p>A engenharia informática dá-te independência para resolver problemas reais e criar o futuro.</p><span class="statement-tail">— A IDEIA CENTRAL DA PALESTRA</span></div>
+    </section>
+
+    <section class="closing section-wrap"><div><p class="eyebrow">03 — 21 DE DEZEMBRO · 14:00</p><h2>O próximo passo<br>começa com uma pergunta<span class="accent">.</span></h2><p>Junta-te à conversa na Sala 301 da Universidade Portucalense.</p><a class="primary-button" href="#evento">Consultar detalhes <span>↑</span></a></div><div class="closing-art" aria-hidden="true"><span class="ring ring-one"></span><span class="ring ring-two"></span><span class="closing-code">&lt;ideia&gt;<br><b>resolver</b><br>&lt;/futuro&gt;</span><span class="closing-spark">✳</span></div></section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">&lt;/&gt;</span><span>ENG<span class="brand-dot">.</span> INFORMÁTICA</span></a><span>O dia a dia de um Engenheiro Informático</span><a href="https://www.instagram.com/um_dia_como_eng_informatico/" target="_blank" rel="noreferrer">Instagram ↗</a></footer>
+</body>
+</html
